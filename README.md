@@ -21,4 +21,5 @@ Business taught me what to solve. Growth taught me how to scale it. Data taught 
 End-to-end AI projects: from the data pipeline, to the AI, to the application people use.
 
 ## Find me
-[www.jonas-rocha.com](https://jonas-rocha.com/?utm_source=github&utm_medium=social&utm_campaign=readme) · [LinkedIn](https://linkedin.com/in/jonasrocha)
+- [www.jonas-rocha.com](https://jonas-rocha.com/?utm_source=github&utm_medium=social&utm_campaign=readme) 
+- [LinkedIn](https://linkedin.com/in/jonasrocha)
