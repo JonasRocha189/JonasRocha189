@@ -1,15 +1,24 @@
-# Hello World, I'm Jonas Rocha
+# Hi, I'm Jonas Rocha
 
-### A passionate Python Developer and Growth Expert 
+Business taught me what to solve. Growth taught me how to scale it. Data taught me how to analyze it. AI Engineering is where I bring it all together.
 
-- I’m currently learning **Data Science and AI Engineer**
+## How the dots connect
+- **Business, at Oscar Group:** led growth and engineering while e-commerce revenue grew threefold, and integrated AI tools for recommendations, search, email and chat.
+- **Growth and AI, at Itaú:** built an automated content platform with Python, AWS, machine learning and an LLM.
+- **Data, at LTV:** automated millions of records into a reliable database and turned them into KPIs.
 
-- 📝 I write articles on [www.jonas-rocha.com](https://jonas-rocha.com/?utm_source=github&utm_medium=social&utm_campaign=readme)
+## What I work with
+- **AI Agents and LLMs:** LangChain, LangGraph, prompt engineering, tool calling
+- **RAG:** embeddings, vector databases (pgvector), hybrid search
+- **Backend:** Python, FastAPI, REST APIs, SQL, PostgreSQL
+- **Cloud and delivery:** AWS, Docker, CI/CD with GitHub Actions
 
-- 📄 Know about my experiences [www.linkedin.com/in/jonasrocha/](https://www.linkedin.com/in/jonasrocha/)
+## What I'm studying now
+- LLM evaluation (evals), observability, guardrails and MCP
+- MSc in Data Science and Business Analytics, HEC Montréal
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jonasrocha" target="blank"> Linkedin </a>
-<a href="https://kaggle.com/jonasrocha" target="blank"> Kaggle </a>
-</p>
+## What's next
+End-to-end AI projects: from the data pipeline, to the AI, to the application people use.
+
+## Find me
+[www.jonas-rocha.com](https://jonas-rocha.com/?utm_source=github&utm_medium=social&utm_campaign=readme) · [LinkedIn](https://linkedin.com/in/jonasrocha)
